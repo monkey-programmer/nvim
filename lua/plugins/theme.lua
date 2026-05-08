@@ -1,0 +1,1 @@
+/home/rikky/.config/omarchy/current/theme/neovim.lua
